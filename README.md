@@ -22,4 +22,4 @@ No build step. Open `index.html`, or run `npx serve`.
 
 It needs a database, a login for the office, and a check on every report before it is shown.
 
-The older one-page version, [Reunite](https://github.com/ISHAN-258/Reunite), is archived.
+The older one-page version, [Reunite](https://github.com/ISHAN-258/Reunite), is no longer updated.
